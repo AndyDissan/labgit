@@ -70,3 +70,6 @@ const styles = StyleSheet.create({
   resetButton: { backgroundColor: '#f44336' },
   buttonText: { color: 'white', fontSize: 18, fontWeight: '600' },
 });
+
+
+//abayaba
